@@ -1,5 +1,6 @@
 # projects
 мои небольшие проекты
+
 [Разбор механик Minecraft прогрессия, идеи и мотивация.pdf](https://github.com/user-attachments/files/36660433/Minecraft.pdf)
 
 [майнкрафт разбор.pdf](https://github.com/user-attachments/files/36660465/default.pdf)
