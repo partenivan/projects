@@ -52,5 +52,5 @@
 
 ## 📫 Контакты
 
-- Telegram: [@partenivan]
-- hh.ru: [(https://hh.ru/resume/efad209cff112ee12e0039ed1f523463646947)]
+- Telegram: [@partenivan](https://t.me/partenivan)
+- hh.ru: [Моё резюме](https://hh.ru/resume/efad209cff112ee12e0039ed1f523463646947)
